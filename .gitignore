@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+
+# Data files (too large for git)
+data/daily_prices_*.json
+data/merged.jsonl
+data/agent_data/
+
+# Logs
+logs/
+*.log
+
+# Runtime config
+data/.runtime_env.json
+.position.lock
+
+# OS
+.DS_Store
+Thumbs.db
